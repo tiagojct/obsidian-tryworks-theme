@@ -60,14 +60,15 @@ Obsidian rounds many shapes on mobile and replaces the dark palette with pure bl
 | --- | --- | --- |
 | Prussian (default) | Prussian blue | Links, focus, selection |
 | Madder | Madder red | The same roles in red |
+| Proof | The macOS selection blue | Monochrome: neutral greys. The blue marks what you select, focus or check, and links (a place to go; a link to a missing note is dashed). Tags and code are ink |
 
 Select the scheme with the [Style Settings](https://github.com/obsidian-community/obsidian-style-settings) plugin. Without that plugin, the theme uses Prussian. The theme also follows Obsidian's accent colour setting.
 
 ## Style Settings options
 
 - Readable line width.
-- Text font: Literata or Atkinson Hyperlegible Next.
-- Heading font: the text font, Literata or Atkinson Hyperlegible Next.
+- Text font: Literata or the sans (Atkinson Hyperlegible Next; Luciole in Proof).
+- Heading font: the text font, Literata or the sans.
 - Space above and below headings.
 - Lining figures instead of oldstyle figures.
 - Justified and hyphenated text in reading view. Hyphenation follows the language of the Obsidian interface.
@@ -94,7 +95,7 @@ Text meets WCAG 2.1 AA contrast on the page and in the sidebars, in both modes a
 The fonts are embedded in `theme.css`, so they work offline and on every device. The theme makes no network calls.
 
 - Literata for text, with simple arrows and comparison signs. Greek and other characters outside the Latin subset use the next font on your system.
-- Atkinson Hyperlegible Next for the interface.
+- Atkinson Hyperlegible Next for the interface. The Proof scheme uses Luciole, a face made and tested for readers with low vision.
 - Atkinson Hyperlegible Mono for code.
 
 If you set a font in Settings, Appearance, your font wins.
@@ -118,6 +119,8 @@ Print and PDF export use a white page. Code blocks on paper have a light field.
 Theme: MIT. See [LICENSE](LICENSE).
 
 Fonts: Literata, Atkinson Hyperlegible Next and Atkinson Hyperlegible Mono, under the SIL Open Font License 1.1. See [fonts/OFL.txt](fonts/OFL.txt).
+
+Luciole, by Laurent Bourcellier and Jonathan Perez for the CTRDV ([luciole-vision.com](https://luciole-vision.com)), under the Creative Commons Attribution 4.0 International licence. See [fonts/Luciole-LICENSE.txt](fonts/Luciole-LICENSE.txt). The font is not modified.
 
 ## Author
 
